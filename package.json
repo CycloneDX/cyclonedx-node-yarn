@@ -66,7 +66,7 @@
     "packageurl-js": "2.0.1",
     "spdx-expression-parse": "4.0.0",
     "typanion": "^3.14.0",
-    "xmlbuilder2": "4.0.3"
+    "xmlbuilder2": "4.1.0"
   },
   "devDependencies": {
     "@cyclonedx/cyclonedx-esbuild": "1.4.4",
