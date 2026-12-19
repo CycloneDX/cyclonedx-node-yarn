@@ -270,7 +270,7 @@ __metadata:
     libxmljs2: "npm:^0.35||^0.37"
     mkdirp: "npm:^3.0.1"
     mocha: "npm:11.8.0"
-    neostandard: "npm:0.14.1"
+    neostandard: "npm:0.14.2"
     normalize-package-data: "npm:8.0.0"
     npm-run-all2: "npm:^9.0.0"
     packageurl-js: "npm:2.0.1"
@@ -4110,10 +4110,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.0.0, globals@npm:^17.9.0":
+"globals@npm:^17.0.0":
   version: 17.14.0
   resolution: "globals@npm:17.14.0"
   checksum: 10c0/422d17c24e87170d4aa566b97a53339ae451c2f4d78512594a7ca951cdb939bc4a85c10071e6dcf77ca63de48713a77f2e71eb9214e44880233dff2090e92731
+  languageName: node
+  linkType: hard
+
+"globals@npm:^17.14.0":
+  version: 17.15.0
+  resolution: "globals@npm:17.15.0"
+  checksum: 10c0/c1999d652518ee87f669ca409cfa136be56eba954a5a88be76c4612bd6aa482746c50a67389904da05e20ca00fe432233989c91fb7724fff3ac26ba4e06eb20e
   languageName: node
   linkType: hard
 
@@ -5389,23 +5396,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"neostandard@npm:0.14.1":
-  version: 0.14.1
-  resolution: "neostandard@npm:0.14.1"
+"neostandard@npm:0.14.2":
+  version: 0.14.2
+  resolution: "neostandard@npm:0.14.2"
   dependencies:
     "@humanwhocodes/gitignore-to-minimatch": "npm:^1.0.2"
     "@stylistic/eslint-plugin": "npm:5.10.0"
     eslint-plugin-n: "npm:^18.2.2"
     eslint-plugin-promise: "npm:^7.3.0"
     find-up: "npm:^8.0.0"
-    globals: "npm:^17.9.0"
+    globals: "npm:^17.14.0"
     peowly: "npm:^2.0.1"
     typescript-eslint: "npm:^8.56.0"
   peerDependencies:
     eslint: ^9.22.0 || ^10.0.0
   bin:
     neostandard: cli.js
-  checksum: 10c0/34614da4fbb2ecb34db01fa4547abddacff94c086592851395a9ac4f8dce426abbcc9a229941a6c8a3a65381498243fce6c963d24dd9173ec8223ca653753ec5
+  checksum: 10c0/a99a99c0b29e4027b41ce285b4398f08a47db424f080bdd0aa64bfaa8fd3d4521eb5b2f34ac3cedfebaa09379df1d6d00a957d13f03ee0c8ea98f747a3cbfa80
   languageName: node
   linkType: hard
 
