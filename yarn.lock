@@ -279,7 +279,7 @@ __metadata:
     typanion: "npm:^3.14.0"
     typescript: "npm:5.9.3"
     typescript-eslint: "npm:8.72.2"
-    xmlbuilder2: "npm:4.0.3"
+    xmlbuilder2: "npm:5.1.4"
   dependenciesMeta:
     eslint:
       unplugged: true
@@ -651,40 +651,40 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oozcitak/dom@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "@oozcitak/dom@npm:2.0.2"
+"@oozcitak/dom@npm:^5.2.1":
+  version: 5.2.1
+  resolution: "@oozcitak/dom@npm:5.2.1"
   dependencies:
-    "@oozcitak/infra": "npm:^2.0.2"
-    "@oozcitak/url": "npm:^3.0.0"
-    "@oozcitak/util": "npm:^10.0.0"
-  checksum: 10c0/053dfec09c6b5a38e2deb601f97313e01184a2c6452c13767a9629aa6686749f6f9d230806c51ab213dd454465b9e0f403cb7c45e210b447d5fe059a780278cf
+    "@oozcitak/infra": "npm:^4.0.0"
+    "@oozcitak/url": "npm:^5.0.0"
+    "@oozcitak/util": "npm:^12.0.0"
+  checksum: 10c0/6f6bf25a6858f94e72f9f3a23cc7594cbcd53943ee8d4b745a5291dd0a91c31e9c84585e9b086db48e0e800c7be8c0b1284caea425884a8a4383d0dab79f4491
   languageName: node
   linkType: hard
 
-"@oozcitak/infra@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "@oozcitak/infra@npm:2.0.2"
+"@oozcitak/infra@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@oozcitak/infra@npm:4.0.0"
   dependencies:
-    "@oozcitak/util": "npm:^10.0.0"
-  checksum: 10c0/26392f3cc6c0787b9256e1eaa39a4dc374dc54f437ea1e8d3314fb41f7bc2c011c3c3eac7bc58b1773968df0c2991ca41761aa12778a0ca4059f0a79002b6205
+    "@oozcitak/util": "npm:^12.0.0"
+  checksum: 10c0/1ac1c6740e09c010a1c0635331a069bed33aa2e1adbaf9136bad22ecf7a8dc3425a05a6c5bb8ccc910faa54795e9d7509b54e9c75101c0ac7217545998a7b1d7
   languageName: node
   linkType: hard
 
-"@oozcitak/url@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "@oozcitak/url@npm:3.0.0"
+"@oozcitak/url@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "@oozcitak/url@npm:5.0.0"
   dependencies:
-    "@oozcitak/infra": "npm:^2.0.2"
-    "@oozcitak/util": "npm:^10.0.0"
-  checksum: 10c0/0a43eb9db072078f0826ea5eeefd5c398e4e47aa6f99a09b87724eed3bf018894de3e6617631547df194ec0ceb965cd5feb9bf666eb094952fed1280770b4f7a
+    "@oozcitak/infra": "npm:^4.0.0"
+    "@oozcitak/util": "npm:^12.0.0"
+  checksum: 10c0/fd67cc7f4433f34d7982509fedc6f2bab2c0bd6518daa7e44a51992911a85b7f323462c6b074b53dacf8d49e0bf31582b00cb1ecfb89615f484ddd34adde271e
   languageName: node
   linkType: hard
 
-"@oozcitak/util@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "@oozcitak/util@npm:10.0.0"
-  checksum: 10c0/4f143f50779790166e747c722383551af819776e7f946c9bd25b9875a128c517c91f058fb4ea11b235388eea83bf7b84a5590f882c74171e95b04487bc2b948d
+"@oozcitak/util@npm:^12.0.0":
+  version: 12.0.0
+  resolution: "@oozcitak/util@npm:12.0.0"
+  checksum: 10c0/04ee1508a33864121c634b1c511429ad442bfead83adabfce9248d2e3dfc8da9a43b921d3de0966743676f1d73cdf06ab9e3dde399b3dddd24db0b4a45e4c131
   languageName: node
   linkType: hard
 
@@ -7559,15 +7559,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xmlbuilder2@npm:4.0.3":
-  version: 4.0.3
-  resolution: "xmlbuilder2@npm:4.0.3"
+"xmlbuilder2@npm:5.1.4":
+  version: 5.1.4
+  resolution: "xmlbuilder2@npm:5.1.4"
   dependencies:
-    "@oozcitak/dom": "npm:^2.0.2"
-    "@oozcitak/infra": "npm:^2.0.2"
-    "@oozcitak/util": "npm:^10.0.0"
+    "@oozcitak/dom": "npm:^5.2.1"
+    "@oozcitak/infra": "npm:^4.0.0"
+    "@oozcitak/url": "npm:^5.0.0"
+    "@oozcitak/util": "npm:^12.0.0"
     js-yaml: "npm:^4.1.1"
-  checksum: 10c0/ba257ca8a29b35d916fda190659b95d861137922fc792f760223f4a3bad07b5f18c992fb3a669d3dd6de6607eff64440cda86de083fc4648e4ec6b8f6be636a0
+  checksum: 10c0/279b9fb1e7143e6337fe1d76e1032e6e429a971a2dc34860c76d1b81860597900d557273909fc04b98e845cd57498ca6afd6b9f3530b39d927f63783f63d5b94
   languageName: node
   linkType: hard
 
