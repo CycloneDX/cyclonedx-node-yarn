@@ -269,7 +269,7 @@ __metadata:
     knip: "npm:6.45.1"
     libxmljs2: "npm:^0.35||^0.37"
     mkdirp: "npm:^3.0.1"
-    mocha: "npm:11.8.0"
+    mocha: "npm:11.8.2"
     neostandard: "npm:0.14.1"
     normalize-package-data: "npm:8.0.0"
     npm-run-all2: "npm:^9.0.0"
@@ -5294,9 +5294,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mocha@npm:11.8.0":
-  version: 11.8.0
-  resolution: "mocha@npm:11.8.0"
+"mocha@npm:11.8.2":
+  version: 11.8.2
+  resolution: "mocha@npm:11.8.2"
   dependencies:
     browser-stdout: "npm:^1.3.1"
     chokidar: "npm:^4.0.1"
@@ -5322,7 +5322,7 @@ __metadata:
   bin:
     _mocha: bin/_mocha
     mocha: bin/mocha.js
-  checksum: 10c0/ca0e1088485b62db2144e6e021471e9bef7e963a8209c5ce98f196621e8bebc2be7ff00852d4157c9eaf24c6a6c93770019288eebdf7b410067c525dd8af8b48
+  checksum: 10c0/38999d5726948c5e1c64e9bf28b2eef1c0f2d4e297fbf944cf7588bbed4378acdce50e6350b16de7ea665e1c35847749eab108f9b651798181ad2957adc91f85
   languageName: node
   linkType: hard
 
